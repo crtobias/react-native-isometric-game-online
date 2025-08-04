@@ -1,0 +1,31 @@
+
+{
+  "type":"Farm",
+  "WorldId":"talasdasda",
+  "storage":[],
+  "width": 20,
+  "height": 20,
+  "defaultTile": "none",
+  "data": [
+    [
+      {
+        "tile": "grass",
+        "object": {
+          "tile": "tree",
+          "colision": "true"
+        }
+      },
+      {
+        "tile": "grass"
+      }
+    ],
+    [
+      {
+        "tile": "grass"
+      },
+      {
+        "tile": "grass"
+      }
+    ]
+  ]
+}
